@@ -1,13 +1,5 @@
 {
-  "chart_file_ids": {
-    "EUR_GBP": "AgACAgQAAxkDAAIIDWsdtOk_c6mCmY_m4aI8ugrg8QHHAAIQEmsb7YboUA47rL5-bD4GAQADAgADeAADPQQ",
-    "EUR_JPY": "AgACAgQAAxkDAAIIDmsdtOswomY7S-dhpLS32pG3Gd9gAAIREmsb7YboUB_-xPenG9PWAQADAgADeAADPQQ",
-    "USD_CHF": "AgACAgQAAxkDAAIID2sdtOzdAaot4ZquY1x4bQeZNC8mAAISEmsb7YboUFJWAuV50a_mAQADAgADeAADPQQ",
-    "NZD_USD": "AgACAgQAAxkDAAIIEGsdtO4KhWq5RkqrLCHSq5nMsszLAAITEmsb7YboUI2AyV7u0zlYAQADAgADeAADPQQ",
-    "AUD_USD": "AgACAgQAAxkDAAIIEWsdtO9L8ZbSVjZRzq0x8eO290jNAAIUEmsb7YboUCp4LLFgRumxAQADAgADeAADPQQ",
-    "USD_CAD": "AgACAgQAAxkDAAIIEmsdtPDKEVr-L7tQaSM9njG--ZaCAAIVEmsb7YboUJcexgIGGIZFAQADAgADeAADPQQ",
-    "GBP_USD": "AgACAgQAAxkDAAIIE2sdtPJlMn7Flws3SSL6BYpQv7KhAAIWEmsb7YboUJqni4ZQ9wKvAQADAgADeAADPQQ"
-  },
+  "chart_file_ids": {},
   "language": "en",
   "last_daily_message_id": 2069,
   "last_daily_message_ids": {
